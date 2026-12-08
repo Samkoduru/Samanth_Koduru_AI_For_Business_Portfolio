@@ -1,0 +1,19 @@
+CIS 5523 Applied AI for Business Portfolio
+Coursework and portfolio compilation: Samanth Koduru, 2026.
+
+Projects 1–6 adapt code, examples, and exercise solutions from:
+Aurélien Géron, Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow,
+third edition. Upstream repository: https://github.com/ageron/handson-ml3
+The upstream Apache License, Version 2.0 is reproduced in LICENSE.
+Existing source acknowledgments are retained in the notebooks.
+
+Changes include selecting assignment sections, restoring imports, compatibility
+fixes, explanatory text, assignment visualizations, evaluation additions, and
+reflections. AI assistance is disclosed in the notebooks and README. Portfolio
+copies add a dated navigation and attribution cell; the original code cells and
+saved outputs are retained. The Project 1 Word report is copied unchanged.
+
+Project 7 uses the assigned uc irvine SMS Spam dataset, distributed at:
+https://huggingface.co/datasets/ucirvine/sms_spam
+Dataset origin and terms remain with their respective authors/providers.
+No dataset downloads, trained model weights, or third-party book PDFs are included.
