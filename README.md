@@ -45,6 +45,7 @@ An MNIST neural network built with Keras/TensorFlow, with learning-rate explorat
 SMS ham/spam classification with text cleaning, tokenization, stemming, Bag-of-Words, TF-IDF, and a Keras neural network. Saved test results: **98.72% accuracy**, **99.13% spam precision**, **90.48% spam recall**, and **0.9461 spam F1**. Includes learning curves, a confusion matrix, a Graphviz workflow, and an interactive classifier.<br>
 
 ## Link to the Project Notebooks:<br>
+[Link to Project on Google](https://drive.google.com/drive/folders/15jgc0tkyG9n-nwxs_XEHP9R-t8UtvQj_?usp=sharing)<br>
 All seven projects are available in the [AI_For_Business collection](AI_For_Business).<br>
 
 ## Viewing and running the work<br>
