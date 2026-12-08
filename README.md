@@ -46,7 +46,6 @@ SMS ham/spam classification with text cleaning, tokenization, stemming, Bag-of-W
 
 ## Link to the Project Notebooks:<br>
 All seven projects are available in the [AI_For_Business collection](AI_For_Business).<br>
-Google Drive folder link: pending Google sign-in and upload.<br>
 
 ## Viewing and running the work<br>
 Open the notebooks on GitHub to inspect saved outputs, or use each **Open in Colab** link to run a copy. If GitHub cannot render a large notebook, use its Colab link. Save a copy to your own Drive before editing. Packages and datasets may need internet access, and PCA/t-SNE/MDS runs can take several minutes. Interactive controls require a running notebook.<br>
